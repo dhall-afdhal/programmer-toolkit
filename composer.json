@@ -1,0 +1,30 @@
+{
+  "name": "programmer-toolkit/php-utils",
+  "description": "PHP Utility Functions - Kumpulan fungsi utility untuk PHP",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "php",
+    "utility",
+    "helper",
+    "toolkit",
+    "functions"
+  ],
+  "authors": [
+    {
+      "name": "Programmer Toolkit",
+      "email": "toolkit@example.com"
+    }
+  ],
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Toolkit\\": "php-utils/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
+

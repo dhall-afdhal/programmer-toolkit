@@ -1,0 +1,33 @@
+{
+  "name": "programmer-toolkit",
+  "version": "1.0.0",
+  "description": "Koleksi lengkap utility functions, code snippets, dan helper tools untuk mempercepat pengembangan aplikasi",
+  "main": "js-utils/utils.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "utility",
+    "helper",
+    "toolkit",
+    "javascript",
+    "php",
+    "python",
+    "css",
+    "utilities",
+    "functions",
+    "snippets"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/programmer-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/programmer-toolkit/issues"
+  },
+  "homepage": "https://github.com/your-username/programmer-toolkit#readme"
+}
+
